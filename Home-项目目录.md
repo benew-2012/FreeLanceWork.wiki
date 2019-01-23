@@ -14,3 +14,6 @@ Welcome to the Seven-Years-Sword wiki!
 6.知识清单.md
 
 7.其他.md
+
+changelog
+20190124 王路西创建
